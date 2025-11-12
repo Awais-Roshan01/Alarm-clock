@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alarm Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="clock" aria-live="polite">00:00:00</div>
+<label for="alarmTime">Alarm Time:</label>
+<input type="time" id="alarmTime" required>
+
+<div class="controls">
+    <button id="setBtn" type="button">Set Alarm</button>
+    <button id="cancelBtn" type="button">Cancel</button>
+    <button id="snoozeBtn" type="button">Snooze</button>
+</div>
+
+<ul id="alarmList" aria-label="Active Alarms"></ul>
+
+<div id="alarmModal" class="hidden" role="dialog" aria-hidden="true">
+    <p> Alarm is Ringing</p>
+    <button id="stopAlarm" type="button" disabled>Stop</button>
+    <button id="modalSnoozeBtn" type="button" disabled>Snooze for 5 min</button>
+</div>
+<audio id="alarmAudio" src="alarm.wav" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
